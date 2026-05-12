@@ -1,0 +1,284 @@
+body {
+  background-image: linear-gradient(rgb(58, 91, 8), rgb(128, 68, 15)); 
+}
+
+
+
+
+#panel1{
+    display:block;
+    color:rgb(255, 255, 255);
+}
+
+#panel2{
+    display:none;
+    color:white;
+}
+
+#panel2.active{
+    display:block;
+}
+
+#panel3{
+    display:none;
+    color:white;
+}
+
+/* #panel3.active{
+    display:block;
+} */
+
+#panel4{
+    display:none;
+    color:white;
+}
+
+/* #panel4.active{
+    display:block;
+} */
+
+#panel5{
+    display:none;
+    color:white;
+}
+/* #panel5.active{
+    display:block;
+} */
+#panel6{
+    display:none;
+    color:white;
+}
+/* #panel6.active{
+    display:block;
+} */
+#panel7{
+    display:none;
+    color:white;
+}
+/* #panel7.active{
+    display:block;
+} */
+#panel8{
+    display:none;
+    color:white;
+}
+/* #panel8.active{
+    display:block;
+} */
+
+
+p{
+    font-size: 20px;
+    text-align:center;
+    margin: 20px;
+}
+
+.panel{
+    font-size: 25px;
+    text-align:center;
+    margin: 20px;
+    margin-top: 100px;
+    color:rgb(255, 255, 255);
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+
+
+.slidecontainer {
+  width: 100%; /* Width of the outside container */
+  /* position:static; */
+}
+
+.slidecontainer2 {
+    width: 100px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 40px auto;
+}
+
+.slidervertical-slider {
+    writing-mode: bt-lr; /* IE */
+    -moz-webkit-appearance: slider-vertical; /* WebKit */
+    width: 150px;
+    height: 400px;
+    transform: rotate(90deg);
+      
+  /* width: 80%; */
+  height: 50%;
+  /* background: #ffffff; Grey background */
+  outline: none;
+  opacity: 0.7;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+    -webkit-appearance: none;
+    appearance: none;
+    background: url('sliderstargraphic.png');
+    /* background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain; */
+    cursor: pointer;
+
+}
+
+/* The slider itself */
+.slider {
+   
+  width: 80%;
+  height: 150px;
+  /* background: #ffffff; Grey background */
+  outline: none;
+  opacity: 0.7;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+    -webkit-appearance: none;
+    appearance: none;
+    background: url('sliderstargraphic.png');
+    /* background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain; */
+    cursor: pointer;
+}
+
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 75px;
+    height: 150px;
+    border: none;
+    background-image: url('sliderstargraphic.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    margin-top: 0px;
+    
+}
+
+.slider::-moz-range-thumb {
+    width: 75px;
+    height: 32px;
+    border: none;
+    background-image: url('sliderstargraphic.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+}
+
+
+
+
+
+
+.slidervertical-slider{
+    /* background-image:url('assets/codingfishfamilyslider-01.png'); */
+     -webkit-appearance: none;
+     /* appearance:slider-vertical; */
+     /* background: url('assets/codingfishfamilyslider-01.png'); */
+    background: transparent;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    cursor: pointer;
+    /* width: 100%;
+    width:3200px; */
+    /* height: 100px;
+    transform:rotate(-90deg);
+    position:absolute; */
+    /* top:1530px;
+    left:-1100px; */
+    pointer-events: none;
+    height: 150px;
+  /* background: #ffffff; Grey background */
+  outline: none;
+  opacity: 0.7;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+    -webkit-appearance: none;
+    appearance: none;
+    background: url('sliderstargraphic.png');
+}
+
+.slidervertical-slider::-webkit-slider-runnable-track {
+    background: transparent;
+}
+
+.slidervertical-slider::-moz-range-track {
+    background: transparent;
+}
+
+.slidervertical-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    background-image:url('assets/duckcharacterslider.png');
+    width: 120px;
+    height: 2000px;
+    border: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    margin-top: 010px;
+    pointer-events: auto;
+     /* animation:bounce 2s infinite ease; */
+}
+
+.slidervertical-slider::-moz-range-thumb {
+    background-image:url('assets/duckcharacterslider.png');
+    width:12em;
+    height: 2000px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    pointer-events: auto;
+    /* animation:bounce 2s infinite ease; */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h1 {
+color:white;
+    overflow: hidden;
+border-right: .15em solid rgb(255, 255, 255);
+white-space: nowrap;
+margin: 0 auto;
+letter-spacing: .08em;
+text-align:center;
+margin:80px;
+width:100%;
+text-align:center;
+animation:
+typing 3.5s steps(40, end),
+blink-caret .75s step-end infinite;
+}
+
+
+@keyframes typing {
+from { width: 0 }
+to { width: 100% }
+}
+
+
+@keyframes blink-caret {
+from, to { border-color: transparent }
+50% { border-color: rgb(255, 255, 255); }
+}
